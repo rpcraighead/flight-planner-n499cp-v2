@@ -6,6 +6,10 @@ Flight planning application for N499CP (2020 Cessna 172S NAV III), built for Civ
 
 **Live:** [flightplanner.rpc-cyberflight.com](https://flightplanner.rpc-cyberflight.com)
 
+## Architecture and scope
+
+The browser presents the route and performance calculations; the service supplies access to supporting aviation data such as charts, terrain, and weather. This is the v2 implementation. See the separate [v3 source repository](https://github.com/rpcraighead/flight-planner-n499cp-v3); the public URL is not proof of which revision is deployed.
+
 ## Features
 
 - **Route Planning** - Enter departure, destination, and waypoints. Calculates fuel burn, time enroute, headings, and wind corrections using real performance data from the C172S POH.
@@ -46,6 +50,6 @@ gcloud run deploy flight-planner \
   --project cyberflight-web
 ```
 
-## Built With
+## Review before using results
 
-Built in under 4 hours using VSCode + Claude. Flight tested in the actual airplane.
+For simulator exercises, cross-check sample route, fuel, and performance results against independent references. Check source timestamps and behavior when charts, weather, or terrain data cannot be loaded. Do not rely on this tool for real-world navigation or dispatch.
